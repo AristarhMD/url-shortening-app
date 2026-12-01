@@ -2,4 +2,70 @@
 
 @theme {
   --font-sans: "Poppins", sans-serif;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-gray-950: #232127;
+  --color-gray-900: #34313d;
+  --color-gray-500: #9e9aa8;
+  --color-gray-400: #bfbfbf;
+  --color-purple-950: #3a3054;
+  --color-purple-900: #4b3f6b;
+  --color-purple-50: #eff1f7;
+  --color-blue-400: #2bd0d0;
+  --color-blue-300: #9ae3e3;
+  --color-red-400: #f46363;
+}
+
+@utility preset-1 {
+  @apply font-bold text-[5rem] leading-[115%] tracking-[-2px];
+}
+
+@utility preset-2 {
+  @apply font-bold text-[2.5rem] leading-[115%] tracking-[-1px];
+}
+
+@utility preset-3 {
+  @apply font-bold text-[1.75rem] leading-[170%] tracking-normal;
+}
+
+@utility preset-4-b {
+  @apply font-bold text-[1.375rem] leading-[150%] tracking-normal;
+}
+
+@utility preset-4-m {
+  @apply font-medium text-[1.375rem] leading-[165%] tracking-normal;
+}
+
+@utility preset-5-b {
+  @apply font-bold text-xl leading-[150%] tracking-normal;
+}
+
+@utility preset-5-m {
+  @apply font-medium text-xl leading-[150%] tracking-normal;
+}
+
+@utility preset-6-b {
+  @apply font-bold text-lg leading-[150%] tracking-normal;
+}
+
+@utility preset-6-m {
+  @apply font-medium text-lg leading-[175%] tracking-normal;
+}
+
+@utility preset-7-b {
+  @apply font-bold text-[0.9375rem] leading-[150%] tracking-normal;
+}
+
+@utility preset-7-m {
+  @apply font-medium text-[0.9375rem] leading-[175%] tracking-normal;
+}
+
+@utility preset-7-mi {
+  @apply font-medium text-[0.9375rem] leading-[120%] tracking-normal italic;
+}
+
+/* General style */
+ul > li,
+nav > button {
+  @apply cursor-pointer;
 }
