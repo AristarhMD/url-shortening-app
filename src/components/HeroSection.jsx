@@ -2,7 +2,7 @@ import heroImg from "/images/illustration-working.svg";
 
 export default function HeroSection() {
   return (
-    <section>
+    <section className="bg-white py-39">
       <div className="flex flex-col xl:flex-row-reverse items-center gap-10 md:gap-14 xl:gap-0 xl:ml-[11.45%]">
         <div className="w-full overflow-hidden">
           <img
