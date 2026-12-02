@@ -9,7 +9,7 @@ export default function HeroSection() {
   };
 
   return (
-    <header className="mx-auto flex items-center justify-between xl:justify-start relative pt-10 w-[87.2%] md:w-[91.66%] xl:w-[77.08%] xl:gap-12">
+    <header className="mx-auto flex items-center justify-between xl:justify-start relative pt-10 w-[87.2%] md:w-[91.66%] xl:w-[77.08%] xl:gap-12 mb-6 md:mb-23 xl:mb-18">
       <Logo type="header" />
 
       {/* Mobile button */}

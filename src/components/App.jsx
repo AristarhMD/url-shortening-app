@@ -1,10 +1,12 @@
 import Header from "./Header.jsx";
+import HeroSection from "./HeroSection.jsx";
 
 function App() {
   return (
     <>
+      <Header />
       <main>
-        <Header />
+        <HeroSection />
       </main>
     </>
   );
