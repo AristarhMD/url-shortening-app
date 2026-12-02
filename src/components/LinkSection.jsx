@@ -1,7 +1,7 @@
 export default function LinkSection() {
   return (
-    <section className="relative">
-      <div className="mx-auto w-[87.2%] md:w-[91.66%] xl:w-[77.08%] relative">
+    <section className="relative mb-38">
+      <div className="mx-auto w-[87.2%] md:w-[91.66%] xl:w-[77.09%] relative">
         <form
           noValidate
           action="#"

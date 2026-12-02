@@ -1,6 +1,7 @@
 import Header from "./Header.jsx";
 import HeroSection from "./HeroSection.jsx";
 import LinkSection from "./LinkSection.jsx";
+import StatisticSection from "./StatisticSection.jsx";
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <main>
         <HeroSection />
         <LinkSection />
+        <StatisticSection />
       </main>
     </>
   );
