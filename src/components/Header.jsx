@@ -16,8 +16,8 @@ export default function HeroSection() {
         {/* Mobile button */}
         <button
           className={`cursor-pointer xl:hidden ${navOpen ? "hidden" : ""}`}
-          on
           onClick={handleToggleMenu}
+          type="button"
         >
           <svg width="24" height="18" xmlns="http://www.w3.org/2000/svg">
             <g fill="#000" fillRule="evenodd" opacity=".5">
@@ -36,7 +36,7 @@ export default function HeroSection() {
               onClick={handleToggleMenu}
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20">
-                <g fill-rule="evenodd" opacity=".5">
+                <g fillRule="evenodd" opacity=".5">
                   <path d="M2.222.808l16.97 16.97-1.414 1.414L.808 2.222z" />
                   <path d="M.808 17.778L17.778.808l1.414 1.414-16.97 16.97z" />
                 </g>
