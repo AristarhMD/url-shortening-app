@@ -8,9 +8,17 @@ export default function HeroSection() {
     setNavOpen((prev) => !prev);
   };
 
+  const handleBackgroundClick = (e) => {
+    if (
+      e.target.classList.contains("mob-background") ||
+      e.target.classList.contains("nav-item")
+    )
+      setNavOpen(false);
+  };
+
   return (
-    <header className="bg-white">
-      <div className="mx-auto flex items-center justify-between xl:justify-start relative pt-10 w-[87.2%] md:w-[91.66%] xl:w-[77.08%] xl:gap-12 pb-6 md:pb-23 xl:pb-18 bg-white">
+    <header className="bg-white relative">
+      <div className="mx-auto flex items-center justify-between xl:justify-start  pt-10 w-[87.2%] md:w-[91.66%] xl:w-[77.08%] xl:gap-12 pb-6 md:pb-23 xl:pb-18 bg-white">
         <Logo type="header" />
 
         {/* Mobile button */}
@@ -28,9 +36,10 @@ export default function HeroSection() {
 
         {/* Mob menu */}
         <div
-          className={`absolute inset-0 w-full xl:hidden ${!navOpen ? "hidden" : ""}`}
+          className={`mob-background fixed inset-0  overflow-y-auto overscroll-contain xl:hidden ${!navOpen ? "hidden" : ""} z-10`}
+          onClick={handleBackgroundClick}
         >
-          <div className="flex flex-col">
+          <div className="mx-auto flex flex-col w-[87.2%] md:w-[91.66%] xl:w-[77.08%]">
             <button
               className="cursor-pointer mt-11.5 mb-6 ml-auto"
               onClick={handleToggleMenu}
@@ -45,13 +54,13 @@ export default function HeroSection() {
 
             <nav className="bg-purple-950 rounded-[10px] text-white preset-6-b flex flex-col gap-8 items-center justify-center py-9 px-4 top-0">
               <ul className="w-full flex flex-col items-center justify-center gap-8">
-                <li>Features</li>
-                <li>Pricing</li>
-                <li>Resources</li>
+                <li className="nav-item">Features</li>
+                <li className="nav-item">Pricing</li>
+                <li className="nav-item">Resources</li>
                 <hr className="w-full border-gray-500/25" />
               </ul>
-              <button className="w-full">Login</button>
-              <button className="w-full md:preset-5-b bg-blue-400 hover:bg-blue-300 active:bg-blue-300 py-2.5 rounded-full">
+              <button className="nav-item w-full">Login</button>
+              <button className="nav-item w-full md:preset-5-b bg-blue-400 hover:bg-blue-300 active:bg-blue-300 py-2.5 rounded-full">
                 Sign Up
               </button>
             </nav>
